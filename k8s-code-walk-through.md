@@ -1,1 +1,0 @@
-read through k8s code and mark down call stacks as reminder, only for myself.
